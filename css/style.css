@@ -1,0 +1,117 @@
+/* Base */
+@import url("base/reset.css");
+@import url("base/variables.css");
+@import url("base/base.css");
+@import url("base/components.css");
+
+/* Layout */
+@import url("layout/header.css");
+@import url("layout/hero.css");
+@import url("layout/clients.css");
+@import url("layout/about.css");
+@import url("layout/services.css");
+@import url("layout/cases.css");
+@import url("layout/process.css");
+@import url("layout/dashboard.css");
+@import url("layout/faq.css");
+@import url("layout/contact.css");
+@import url("layout/footer.css");
+
+/* Responsividade */
+@import url("base/responsive.css");
+
+.header{
+
+    transition:.35s;
+
+}
+
+.header.scrolled{
+
+    background:rgba(10,10,10,.95);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:1s;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+.back-to-top{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--color-primary);
+
+    color:#000;
+
+    font-size:1.4rem;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.35s ease;
+
+    z-index:999;
+
+}
+
+.back-to-top:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.back-to-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
